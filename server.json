@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ElenMiro/todo-ish",
+  "title": "TODO-ish: Tasks & Reminders",
+  "description": "To-do list and day planner: add, change and complete tasks with dates and reminders. Never deletes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://it4music.com/projects/todo-ish/assistants/",
+  "repository": {
+    "url": "https://github.com/ElenMiro/todo-ish",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://todoish-4ab1b.web.app/mcp"
+    }
+  ]
+}
